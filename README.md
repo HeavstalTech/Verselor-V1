@@ -1,4 +1,4 @@
-<h1 align="center">VERSELOR-V1 BY HEAVSTAL TECH™<br></h1>
+<h1 align="center">QUEEN AYANDA-V1 BY HEAVSTAL TECH™<br></h1>
 <p align="center">
  <a><img src='https://i.imgur.com/LyHic3i.gif'/></a><a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 <img src="https://bots.heavstal.com.ng/bot-images/verselor-img-one.png" width="300" height="300"/>
